@@ -6,8 +6,8 @@
 ### _Hiai sourcecode zang a paudang a laisiangthou na bawl ut leh hiai a nuai a dan ana zui leteh:_
 
 1. Amasa in a poimoh pen hiai [app/src/main/res/raw](https://github.com/maktaduai/Laisiangthou/tree/master/app/src/main/res/raw) ah lut leteh hiai mun a files omte, **eaa, eab, eac, ead, eae leh eaf** banah **laa, lab, lac, lad leh laf** kichi neinoi te khah database files ahi ua, hilele a ki split ahi uh. Huai a **e** a kipante ESV ahi ua, **l** a kipante Paite pau a Laisiangthou ahi uh. Hiaite copy khia inla hiai [Cygwin kichi](http://cygwin.com/setup-x86_64.exe) download in. 32-bit version hiai ah [Cygwin 32-bit](http://cygwin.com/setup-x86.exe).
-2. Hiai cygwin open inla atung a files te na save na folder ah navigate in. CMD command zattheih ahi. Linux te CMD ahi Cygwin khah :smile:. Aleh, hiai command zangin database files ki split-te join non in: `copy /m ea_* esv.db` or `copy /m la_* bible.db`. Hiai a sqlite database files te na gawmkik theih aleh, hiai pen Sqlite Browser khat peuhpeuh in open inla, a thute nang mahni pau in kheng leteh. Hiai khah a step poimoh pen ahi.
-3. A thute pen na deih dandan a na edit khitchiang in hiai command zang in split non in: `split --bytes=1024m bible.db xa`. Huaizoh **raw** folder sung ah guanglut non. Tu'n Android Studio ah load inla, build and run.
+2. Hiai Cygwin Terminal open inla atung a files te na save na folder ah navigate in, hiai dan in: `cd E:\ **enter** DBFILESAVENAMUN **enter**`. CMD command zattheih ahi. Linux te CMD ahi achi uh Cygwin khah :smile:. Aleh, hiai command zangin database files ki split-te join non in: `cat ea_*>esv.db` or `cat la_*>bible.db`. Hiai a sqlite database files te na gawmkik theih aleh, hiai pen Sqlite Browser khat peuhpeuh in open inla, a thute nang mahni pau in kheng leteh. Hiai khah a step poimoh pen ahi.
+3. A thute pen na deih dandan a na edit khitchiang in hiai command zang in split non in: `split --bytes=1024k bible.db xa`. Huaizoh **raw** folder sung ah guanglut non. Tu'n Android Studio ah load inla, build and run.
 
 ***
 
