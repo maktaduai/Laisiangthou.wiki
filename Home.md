@@ -13,9 +13,9 @@
 
 ### Playstore a upload ut maw?
 
-Na upload ut aleh bel hiai dan a na bawlthak ngai ding ahi. Laisiangthou chih min zang a chuh upload theihlouh ding, banah hiai sourcecode' package min zang a leng upload theilou ding na hihziak in na Bible app bawl amin leh a package minte na khek ngai ding.
+Na upload ut aleh bel na bawlthak ngai ding ahi. Laisiangthou chih min zang a chuh upload theihlouh ding, banah hiai sourcecode' package min zang a leng upload theilou ding na hihziak in na Bible app bawl amin leh a package minte na khek ngai ding. Playstore a na upload dek chiah na app bawl name and package a kibatpih a om hiam chih check masa di'n chin, a om kei aleh pai mai ding ahi e.
 
-Ahoih pen ding chuh, Android Studio ah New Project bawlthak inla, a package min leh a app min nang deih dandan in khek in. Etsaknadi'n: com.koupau.koupauabible (app/koupau/koupauabible) chihtoh kibang ahi. Hiai te, `**package name leh app name**`, na khek khit aleh chuh adang te ahi bangbang in copy suk leteh le poi kenteh. Playstore a na upload dek chia a app min leh a package min a kibatpih a om hiam chih check masa di'n chin, a om kei aleh pai mai ding ahi e.
+Huai a akibatpih a omlouh na di'n hichia hih ahoih pen di chuh: Android Studio ah New Project bawlthak inla, a package min leh a app min nang deih dandan in khek in. Etsaknadi'n: com.koupau.koupauabible (app/koupau/koupauabible) chihtoh kibang ahi. Hiai te, `**package name leh app name**`, na khek khit aleh chuh adang te ahi bangbang in copy suk leteh le poi kenteh.
 
 ***
 Hiai atung a te chiang zou nasak ke'h hong [contact](mailto:tglalphualte@gmail.com) in, ka hihtheih dandan in ko'n panpih man leh kon panpih sawm di.
