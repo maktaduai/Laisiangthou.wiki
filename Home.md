@@ -2,7 +2,7 @@
 
 ***
 ## Further Development
-It is intended that development should continue, and bug fixes as they occurred, would continue to be done. The ultimate aim in uploading the complete sourcecode here is so that somebody would be willing to takeup further development as I won't be able to spare as much time as necessary updating this in the future.
+It is intended that development should continue and bug fixes, as they occurred, would continue to be done. The ultimate aim in uploading the complete sourcecode here is so that somebody would takeup further development. I won't be able to spare as much time as necessary updating this in the future.
 ***
 ## Current Status
 1. Version 3.0 is about to be finalized.
