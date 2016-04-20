@@ -1,0 +1,21 @@
+# Laisiangthou Wiki
+
+***
+
+
+### _Hiai sourcecode zang a paudang a laisiangthou na bawl ut leh hiai a nuai a dan ana zui leteh.:_
+
+1. Amasa in a poimoh pen hiai [app/src/main/res/raw](https://github.com/maktaduai/Laisiangthou/tree/master/app/src/main/res/raw) ah lut leteh hiai mun a files omte, **eaa, eab, eac, ead, eae leh eaf** banah **laa, lab, lac, lad leh laf** kichi neinoi te khah database files ahi ua, hilele a ki split ahi uh. Huai a **e** a kipante ESV ahi ua, **l** a kipante Paite pau a Laisiangthou ahi uh. Hiaite copy khia inla hiai [Cygwin kichi](http://cygwin.com/setup-x86_64.exe) download in. 32-bit version hiai ah [Cygwin 32-bit](http://cygwin.com/setup-x86.exe).
+2. Hiai cygwin open inla atung a files te na save na folder ah navigate in. CMD command zattheih ahi. Linux te CMD ahi Cygwin khah :smile:. Aleh, hiai command zangin database files ki split-te join non in: `copy /m ea_* esv.db` or `copy /m la_* bible.db`. Hiai a sqlite database files te na gawmkik theih aleh, hiai pen Sqlite Browser khat peuhpeuh in open inla, a thute nang mahni pau in kheng leteh. Hiai khah a step poimoh pen ahi.
+3. A thute pen na deih dandan a na edit khitchiang in hiai command zang in split non in: `split --bytes=1024m bible.db xa`. Huaizoh **raw** folder sung ah guanglut non. Tu'n Android Studio ah load inla, build and run.
+
+***
+
+### Playstore a upload ut maw?
+
+Na upload ut aleh bel hiai dan a na bawlthak ngai ding ahi. Laisiangthou chih min zang a chuh upload theihlouh ding, banah hiai sourcecode' package min zang a leng upload theilou ding na hihziak in na Bible app bawl amin leh a package minte na khek ngai ding.
+
+Ahoih pen ding chuh, Android Studio ah New Project bawlthak inla, a package min leh a app min nang deih dandan in khek in. Etsaknadi'n: com.koupau.koupauabible (app/koupau/koupauabible) chihtoh kibang ahi. Hiai te, `**package name leh app name**`, na khek khit aleh chuh adang te ahi bangbang in copy suk leteh le poi kenteh. Playstore a na upload dek chia a app min leh a package min a kibatpih a om hiam chih check masa di'n chin, a om kei aleh pai mai ding ahi e.
+
+***
+Hiai atung a te chiang zou nasak ke'h hong [contact](mailto:tglalphualte@gmail.com) in, ka hihtheih dandan in ko'n panpih man leh kon panpih sawm di.
