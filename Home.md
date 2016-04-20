@@ -1,8 +1,17 @@
 # Laisiangthou Wiki
 
 ***
+## Further Development
+It is intended that development should continue, and bug fixes as they occurred, would continue to be done. The ultimate aim in uploading the complete sourcecode here is so that somebody would be willing to takeup further development as I won't be able to spare as much time as necessary updating this in the future.
+***
+## Current Status
+1. Version 3.0 is about to be finalized.
+2. Expect some changes in the User Interface this time too.
+3. In an effort to strive for a better, faster and more fluid user experience, code optimization will be done.
+4. Will try to fix whatever resources or layout parameters that contributes to the perceivable lag in the app.
 
-
+***
+## Guide
 ### _Hiai sourcecode zang a paudang a laisiangthou na bawl ut leh hiai a nuai a dan ana zui leteh:_
 
 1. Amasa in a poimoh pen hiai [app/src/main/res/raw](https://github.com/maktaduai/Laisiangthou/tree/master/app/src/main/res/raw) ah lut leteh hiai mun a files omte, **eaa, eab, eac, ead, eae leh eaf** banah **laa, lab, lac, lad leh laf** kichi neinoi te khah database files ahi ua, hilele a ki split ahi uh. Huai a **e** a kipante ESV ahi ua, **l** a kipante Paite pau a Laisiangthou ahi uh. Hiaite copy khia inla hiai [Cygwin kichi](http://cygwin.com/setup-x86_64.exe) download in. 32-bit version hiai ah [Cygwin 32-bit](http://cygwin.com/setup-x86.exe).
